@@ -1,0 +1,1 @@
+and(ri!stockQuantity > 0, ri!stockQuantity < 3)

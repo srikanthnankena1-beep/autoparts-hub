@@ -1,0 +1,9 @@
+if(
+  ri!stockQuantity = 0,
+  "Out of Stock",
+  if(
+    ri!stockQuantity < 3,
+    "Low Stock",
+    "In Stock"
+  )
+)
